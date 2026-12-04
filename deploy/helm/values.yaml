@@ -1,0 +1,12 @@
+replicaCount: 2
+
+image:
+  repository: sawantvarsha/myrepo
+  tag: "6"
+  pullPolicy: IfNotPresent
+
+containerPort: 3000
+
+service:
+  type: ClusterIP
+  port: 80
